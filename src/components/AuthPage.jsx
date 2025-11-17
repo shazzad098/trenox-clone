@@ -5,9 +5,9 @@ import { gsap } from 'gsap';
 import { Mail, Lock, User, ArrowRight } from 'lucide-react';
 
 const AuthPage = ({ onClose }) => {
-  const [isLogin, setIsLogin] = useState(true); // ডিফল্টভাবে লগইন কার্ড দেখাবে
+  const [isLogin, setIsLogin] = useState(true);
   const pageRef = useRef(null);
-  const cardContainerRef = useRef(null); // কার্ড কন্টেইনারের জন্য ref
+  const cardContainerRef = useRef(null);
 
   // পুরো পেজ লোড হওয়ার অ্যানিমেশন
   useLayoutEffect(() => {
